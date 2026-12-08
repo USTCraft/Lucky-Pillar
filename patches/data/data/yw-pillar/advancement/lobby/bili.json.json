@@ -1,0 +1,50 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "criteria",
+        "bili",
+        "conditions",
+        "entity",
+        "nbt"
+      ]
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "bili",
+        "conditions",
+        "entity",
+        "type"
+      ],
+      "entity_properties"
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "bili",
+        "conditions",
+        "entity",
+        "entity"
+      ],
+      "this"
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "bili",
+        "conditions",
+        "entity",
+        "predicate"
+      ],
+      {
+        "nbt": "{Tags:[\"ita.bili\",\"lobby.bili\"]}",
+        "entity_type": "interaction"
+      }
+    ]
+  ]
+}

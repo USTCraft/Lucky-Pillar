@@ -1,0 +1,50 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "criteria",
+        "bug",
+        "conditions",
+        "entity",
+        "nbt"
+      ]
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "bug",
+        "conditions",
+        "entity",
+        "type"
+      ],
+      "entity_properties"
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "bug",
+        "conditions",
+        "entity",
+        "entity"
+      ],
+      "this"
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "bug",
+        "conditions",
+        "entity",
+        "predicate"
+      ],
+      {
+        "nbt": "{Tags:[\"ita.bug\",\"lobby.bug\"]}",
+        "entity_type": "interaction"
+      }
+    ]
+  ]
+}

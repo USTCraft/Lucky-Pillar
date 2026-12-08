@@ -1,0 +1,17 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "condition"
+      ]
+    ],
+    [
+      "set",
+      [
+        "type"
+      ],
+      "location_check"
+    ]
+  ]
+}

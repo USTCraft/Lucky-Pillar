@@ -1,0 +1,50 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "criteria",
+        "discord",
+        "conditions",
+        "entity",
+        "nbt"
+      ]
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "discord",
+        "conditions",
+        "entity",
+        "type"
+      ],
+      "entity_properties"
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "discord",
+        "conditions",
+        "entity",
+        "entity"
+      ],
+      "this"
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "discord",
+        "conditions",
+        "entity",
+        "predicate"
+      ],
+      {
+        "nbt": "{Tags:[\"ita.discord\",\"lobby.discord\"]}",
+        "entity_type": "interaction"
+      }
+    ]
+  ]
+}

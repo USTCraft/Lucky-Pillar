@@ -1,0 +1,24 @@
+{
+  "edits": [
+    [
+      "set",
+      [
+        "criteria",
+        "test",
+        "conditions",
+        "location"
+      ],
+      {
+        "type": "all_of",
+        "terms": [
+          {
+            "type": "match_block",
+            "predicate": {
+              "blocks": "spawner"
+            }
+          }
+        ]
+      }
+    ]
+  ]
+}

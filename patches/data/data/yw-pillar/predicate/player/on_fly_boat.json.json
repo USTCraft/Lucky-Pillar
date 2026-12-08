@@ -1,0 +1,34 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "condition"
+      ]
+    ],
+    [
+      "remove",
+      [
+        "predicate",
+        "vehicle",
+        "type"
+      ]
+    ],
+    [
+      "set",
+      [
+        "predicate",
+        "vehicle",
+        "entity_type"
+      ],
+      "oak_boat"
+    ],
+    [
+      "set",
+      [
+        "type"
+      ],
+      "entity_properties"
+    ]
+  ]
+}

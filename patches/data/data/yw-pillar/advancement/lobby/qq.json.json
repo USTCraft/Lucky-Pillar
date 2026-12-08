@@ -1,0 +1,50 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "criteria",
+        "qq",
+        "conditions",
+        "entity",
+        "nbt"
+      ]
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "qq",
+        "conditions",
+        "entity",
+        "type"
+      ],
+      "entity_properties"
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "qq",
+        "conditions",
+        "entity",
+        "entity"
+      ],
+      "this"
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "qq",
+        "conditions",
+        "entity",
+        "predicate"
+      ],
+      {
+        "nbt": "{Tags:[\"ita.qq\",\"lobby.qq\"]}",
+        "entity_type": "interaction"
+      }
+    ]
+  ]
+}

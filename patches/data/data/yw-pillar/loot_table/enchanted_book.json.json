@@ -1,0 +1,82 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        0,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        0,
+        "modifier"
+      ],
+      [
+        {
+          "type": "enchant_randomly"
+        },
+        {
+          "lore": [
+            [
+              {
+                "color": "gray",
+                "translate": "json.yw-pillar.loot_table.enchanted_book.1",
+                "fallback": "附魔书放置在"
+              },
+              {
+                "color": "gold",
+                "translate": "json.yw-pillar.loot_table.enchanted_book.2",
+                "fallback": "主手"
+              },
+              {
+                "color": "gray",
+                "translate": "json.yw-pillar.loot_table.enchanted_book.3",
+                "fallback": "，需要附魔的物品放置在"
+              },
+              {
+                "color": "gold",
+                "translate": "json.yw-pillar.loot_table.enchanted_book.4",
+                "fallback": "副手"
+              }
+            ],
+            [
+              {
+                "color": "gold",
+                "translate": "json.yw-pillar.loot_table.enchanted_book.5",
+                "fallback": "右键"
+              },
+              {
+                "color": "gray",
+                "translate": "json.yw-pillar.loot_table.enchanted_book.6",
+                "fallback": "进行附魔"
+              }
+            ]
+          ],
+          "mode": "append",
+          "type": "set_lore"
+        },
+        {
+          "components": {
+            "consumable": {
+              "animation": "none",
+              "has_consume_particles": false,
+              "sound": "block.enchantment_table.use"
+            },
+            "custom_data": {
+              "item": "enchanted_book"
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ]
+  ]
+}

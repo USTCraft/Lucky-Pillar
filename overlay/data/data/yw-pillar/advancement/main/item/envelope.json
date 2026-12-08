@@ -1,0 +1,34 @@
+{
+  "parent": "yw-pillar:main/item/root",
+  "criteria": {
+    "horn": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:paper",
+            "predicates": {
+              "minecraft:custom_data": {
+                "item": "envelope"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:paper",
+      "components": {"minecraft:item_model": "yw-pillar:special/envelope"}
+    },
+    "title": {
+      "text": "信封",
+      "color": "gold",
+      "italic": false
+    },
+    "description": {
+      "text": "拆开信封，听到亮票时揭晓。"
+    }
+  }
+}

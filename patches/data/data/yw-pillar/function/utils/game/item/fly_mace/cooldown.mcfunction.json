@@ -1,0 +1,21 @@
+[
+ [
+  0,
+  412
+ ],
+ "score @s Enchant.wind_brust_plus_cooldown matches 97 run tag @s remove fly_mace.pending_sound\r\nexecute if ",
+ [
+  412,
+  851
+ ],
+ "中国人能飞",
+ [
+  866,
+  1530
+ ],
+ "中国人能飞",
+ [
+  1545,
+  1894
+ ]
+]

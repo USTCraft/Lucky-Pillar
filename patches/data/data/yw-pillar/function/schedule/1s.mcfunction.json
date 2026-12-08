@@ -1,0 +1,11 @@
+[
+ [
+  0,
+  280
+ ],
+ "# Advance an existing shower before a map can draw a new event and spawn its first wave.\r\nexecute if score #Game EventID matches 6 if score #Timer EventDura.Sec matches 1.. run function yw-pillar:game/event/6_rain/tick\r\n",
+ [
+  280,
+  1465
+ ]
+]

@@ -1,0 +1,63 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "criteria",
+        "enchanted_book",
+        "conditions",
+        "player",
+        "equipment"
+      ]
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "enchanted_book",
+        "conditions",
+        "player",
+        "type"
+      ],
+      "entity_properties"
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "enchanted_book",
+        "conditions",
+        "player",
+        "entity"
+      ],
+      "this"
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "enchanted_book",
+        "conditions",
+        "player",
+        "predicate"
+      ],
+      {
+        "equipment": {
+          "mainhand": {
+            "items": "enchanted_book",
+            "predicates": {
+              "custom_data": {
+                "item": "enchanted_book"
+              }
+            }
+          },
+          "offhand": {
+            "count": {
+              "min": 1
+            }
+          }
+        }
+      }
+    ]
+  ]
+}

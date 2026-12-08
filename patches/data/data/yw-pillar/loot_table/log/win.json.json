@@ -1,0 +1,76 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        0,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        0,
+        "modifier"
+      ],
+      [
+        {
+          "entity": "this",
+          "lore": [
+            [
+              {
+                "italic": false,
+                "color": "white",
+                "translate": "json.yw-pillar.advancement.main.item.godly_pickaxe.2",
+                "fallback": ""
+              },
+              {
+                "color": "dark_purple",
+                "nbt": "temp.time",
+                "storage": "yw-pillar:log"
+              },
+              {
+                "color": "aqua",
+                "extra": [
+                  {
+                    "score": {
+                      "name": "#Timer",
+                      "objective": "GameTime.Min"
+                    }
+                  },
+                  ":",
+                  {
+                    "score": {
+                      "name": "#Timer",
+                      "objective": "GameTime.Sec"
+                    }
+                  },
+                  "]"
+                ],
+                "translate": "json.yw-pillar.loot_table.log.event.1",
+                "fallback": "["
+              },
+              {
+                "color": "gold",
+                "bold": true,
+                "translate": "json.yw-pillar.loot_table.log.win.1",
+                "fallback": "[MVP]"
+              },
+              {
+                "selector": "@s"
+              }
+            ]
+          ],
+          "mode": "append",
+          "type": "set_lore"
+        }
+      ]
+    ]
+  ]
+}

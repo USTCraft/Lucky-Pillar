@@ -1,0 +1,11 @@
+[
+ [
+  0,
+  205
+ ],
+ "execute if data storage animated_java:temp args.owner run data modify entity @s data.owner set from storage animated_java:temp args.owner\n",
+ [
+  205,
+  1422
+ ]
+]

@@ -1,0 +1,58 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "criteria",
+        "pixie",
+        "conditions",
+        "player",
+        "equipment"
+      ]
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "pixie",
+        "conditions",
+        "player",
+        "type"
+      ],
+      "entity_properties"
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "pixie",
+        "conditions",
+        "player",
+        "entity"
+      ],
+      "this"
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "pixie",
+        "conditions",
+        "player",
+        "predicate"
+      ],
+      {
+        "equipment": {
+          "feet": {
+            "items": "netherite_boots",
+            "predicates": {
+              "custom_data": {
+                "item": "pixie"
+              }
+            }
+          }
+        }
+      }
+    ]
+  ]
+}

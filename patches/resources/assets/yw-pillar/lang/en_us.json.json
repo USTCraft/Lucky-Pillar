@@ -1,0 +1,60 @@
+{
+  "edits": [
+    [
+      "set",
+      [
+        "json.yw-pillar.advancement.main.item.fly_mace.1"
+      ],
+      "Chinese People Can Fly"
+    ],
+    [
+      "set",
+      [
+        "yw-pillar.sound.meme.friends_wine"
+      ],
+      "Music: Friends’ Wine"
+    ],
+    [
+      "set",
+      [
+        "yw-pillar.sound.meme.chinese_can_fly"
+      ],
+      "Chinese people can fly!"
+    ],
+    [
+      "set",
+      [
+        "yw-pillar.sound.meme.cow_mama"
+      ],
+      "Mama!"
+    ],
+    [
+      "set",
+      [
+        "yw-pillar.sound.meme.cow_reply"
+      ],
+      "Cow, come!"
+    ],
+    [
+      "set",
+      [
+        "yw-pillar.sound.meme.million_pound"
+      ],
+      "Envelope-opening music plays"
+    ],
+    [
+      "set",
+      [
+        "yw-pillar.sound.meme.fududu"
+      ],
+      "胆子真是肥嘟嘟的"
+    ],
+    [
+      "set",
+      [
+        "yw-pillar.sound.meme.huaqiang_melon"
+      ],
+      "杀人啦"
+    ]
+  ]
+}

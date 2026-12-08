@@ -1,0 +1,750 @@
+{
+  "type": "multi_action",
+  "title": "随机事件开关",
+  "columns": 2,
+  "actions": [
+    {
+      "label": {
+        "text": "启用 · 夜晚降临",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 1"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 夜晚降临",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -1"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 铁砧下落",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 2"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 铁砧下落",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -2"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 龙袭",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 3"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 龙袭",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -3"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 凋灵",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 4"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 凋灵",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -4"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · FLY",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 5"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · FLY",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -5"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 箭雨",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 6"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 箭雨",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -6"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 踏空",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 7"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 踏空",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -7"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 自转",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 8"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 自转",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -8"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 雷击",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 9"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 雷击",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -9"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 你好,世界",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 10"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 你好,世界",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -10"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 「不死」",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 11"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 「不死」",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -11"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 断腿",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 12"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 断腿",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -12"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 一击必杀",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 13"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 一击必杀",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -13"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · CREEPER",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 14"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · CREEPER",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -14"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 摸摸",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 15"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 摸摸",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -15"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 背包交换",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 16"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 背包交换",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -16"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 国王游戏",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 17"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 国王游戏",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -17"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 幸运玩偶",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 18"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 幸运玩偶",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -18"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 饿啊饿啊",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 19"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 饿啊饿啊",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -19"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 黑",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 20"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 黑",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -20"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · Speed",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 21"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · Speed",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -21"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 迷你化",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 22"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 迷你化",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -22"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 巨大化",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 23"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 巨大化",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -23"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 核电",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 24"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 核电",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -24"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 雨天",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 25"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 雨天",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -25"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 贪吃的史莱姆",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 26"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 贪吃的史莱姆",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -26"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 位置交换",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 27"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 位置交换",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -27"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 岩浆上升",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 28"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 岩浆上升",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -28"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 看我看我",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 29"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 看我看我",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -29"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 我火了",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 30"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 我火了",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -30"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 键位反转",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 31"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 键位反转",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -31"
+      }
+    },
+    {
+      "label": {
+        "text": "启用 · 邦友の酒",
+        "color": "green",
+        "shadow_color": -11832829,
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set 32"
+      }
+    },
+    {
+      "label": {
+        "text": "禁用 · 邦友の酒",
+        "color": "red",
+        "bold": true
+      },
+      "action": {
+        "type": "run_command",
+        "command": "trigger EventSetting set -32"
+      }
+    }
+  ],
+  "exit_action": {
+    "label": "返回",
+    "action": {
+      "type": "run_command",
+      "command": "trigger TriggerSetting.Dialog set 1"
+    }
+  }
+}

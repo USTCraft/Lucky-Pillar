@@ -1,0 +1,7 @@
+[
+ [
+  0,
+  1073
+ ],
+ "scoreboard players enable @a EventSetting\r\nexecute as @a unless score @s EventSetting matches 0 run function yw-pillar:settings/set_event\r\nscoreboard players enable @a TimeLoot\r\nexecute as @a unless score @s TimeLoot matches 0 run function yw-pillar:settings/apply_time {objective:\"TimeLoot\",field:\"loot_time\"}\r\nscoreboard players enable @a TimeEvent\r\nexecute as @a unless score @s TimeEvent matches 0 run function yw-pillar:settings/apply_time {objective:\"TimeEvent\",field:\"event_time\"}\r\nscoreboard players enable @a TimeBorder\r\nexecute as @a unless score @s TimeBorder matches 0 run function yw-pillar:settings/apply_time {objective:\"TimeBorder\",field:\"border_time\"}\r\nscoreboard players enable @a TimeBegin\r\nexecute as @a unless score @s TimeBegin matches 0 run function yw-pillar:settings/apply_time {objective:\"TimeBegin\",field:\"begin_time\"}\r\n"
+]

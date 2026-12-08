@@ -1,0 +1,60 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:potion",
+          "modifier": [
+            {
+              "type": "set_components",
+              "components": {
+                "custom_name": {
+                  "text": "邦友の酒",
+                  "color": "gold",
+                  "italic": false
+                },
+                "custom_data": {
+                  "item": "friends_wine"
+                },
+                "potion_contents": {
+                  "custom_color": 16262179,
+                  "custom_effects": [
+                    {
+                      "id": "minecraft:regeneration",
+                      "amplifier": 1,
+                      "duration": 440
+                    },
+                    {
+                      "id": "minecraft:night_vision",
+                      "amplifier": 0,
+                      "duration": 440
+                    },
+                    {
+                      "id": "minecraft:water_breathing",
+                      "amplifier": 0,
+                      "duration": 440
+                    }
+                  ]
+                },
+                "lore": [
+                  {
+                    "text": "饮用后随音乐伸缩，最长 22 秒。",
+                    "color": "light_purple",
+                    "italic": false
+                  },
+                  {
+                    "text": "60% 概率赠予另一名在场选手。",
+                    "color": "yellow",
+                    "italic": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

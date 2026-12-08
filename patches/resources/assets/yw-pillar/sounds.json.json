@@ -1,0 +1,204 @@
+{
+  "edits": [
+    [
+      "set",
+      [
+        "meme.wddd",
+        "sounds",
+        0,
+        "volume"
+      ],
+      0.5047
+    ],
+    [
+      "set",
+      [
+        "meme.bblb",
+        "sounds",
+        0,
+        "volume"
+      ],
+      0.9517
+    ],
+    [
+      "set",
+      [
+        "meme.friends_wine"
+      ],
+      {
+        "sounds": [
+          {
+            "name": "minecraft:block.note_block.chime",
+            "type": "event"
+          }
+        ],
+        "subtitle": "yw-pillar.sound.meme.friends_wine"
+      }
+    ],
+    [
+      "set",
+      [
+        "meme.chinese_can_fly"
+      ],
+      {
+        "sounds": [
+          {
+            "name": "minecraft:entity.wind_charge.wind_burst",
+            "type": "event"
+          }
+        ],
+        "subtitle": "yw-pillar.sound.meme.chinese_can_fly"
+      }
+    ],
+    [
+      "set",
+      [
+        "meme.cow_mama"
+      ],
+      {
+        "sounds": [
+          {
+            "name": "minecraft:entity.goat.ambient",
+            "type": "event"
+          }
+        ],
+        "subtitle": "yw-pillar.sound.meme.cow_mama"
+      }
+    ],
+    [
+      "set",
+      [
+        "meme.cow_reply"
+      ],
+      {
+        "sounds": [
+          {
+            "name": "minecraft:entity.cow.ambient",
+            "type": "event"
+          }
+        ],
+        "subtitle": "yw-pillar.sound.meme.cow_reply"
+      }
+    ],
+    [
+      "set",
+      [
+        "meme.million_pound"
+      ],
+      {
+        "sounds": [
+          {
+            "name": "minecraft:block.note_block.chime",
+            "type": "event"
+          }
+        ],
+        "subtitle": "yw-pillar.sound.meme.million_pound"
+      }
+    ],
+    [
+      "set",
+      [
+        "meme.huaqiang_melon_1"
+      ],
+      {
+        "sounds": [
+          {
+            "name": "minecraft:block.wood.break",
+            "type": "event"
+          }
+        ],
+        "subtitle": "yw-pillar.sound.meme.huaqiang_melon"
+      }
+    ],
+    [
+      "set",
+      [
+        "meme.huaqiang_melon_2"
+      ],
+      {
+        "sounds": [
+          {
+            "name": "minecraft:block.wood.break",
+            "type": "event"
+          }
+        ],
+        "subtitle": "yw-pillar.sound.meme.huaqiang_melon"
+      }
+    ],
+    [
+      "set",
+      [
+        "meme.huaqiang_melon_3"
+      ],
+      {
+        "sounds": [
+          {
+            "name": "minecraft:block.wood.break",
+            "type": "event"
+          }
+        ],
+        "subtitle": "yw-pillar.sound.meme.huaqiang_melon"
+      }
+    ],
+    [
+      "set",
+      [
+        "meme.huaqiang_melon_4"
+      ],
+      {
+        "sounds": [
+          {
+            "name": "minecraft:block.wood.break",
+            "type": "event"
+          }
+        ],
+        "subtitle": "yw-pillar.sound.meme.huaqiang_melon"
+      }
+    ],
+    [
+      "set",
+      [
+        "meme.huaqiang_melon_5"
+      ],
+      {
+        "sounds": [
+          {
+            "name": "minecraft:block.wood.break",
+            "type": "event"
+          }
+        ],
+        "subtitle": "yw-pillar.sound.meme.huaqiang_melon"
+      }
+    ],
+    [
+      "set",
+      [
+        "meme.huaqiang_melon_6"
+      ],
+      {
+        "sounds": [
+          {
+            "name": "minecraft:block.wood.break",
+            "type": "event"
+          }
+        ],
+        "subtitle": "yw-pillar.sound.meme.huaqiang_melon"
+      }
+    ],
+    [
+      "set",
+      [
+        "meme.fududu"
+      ],
+      {
+        "sounds": [
+          {
+            "name": "minecraft:entity.cow.ambient",
+            "type": "event"
+          }
+        ],
+        "subtitle": "yw-pillar.sound.meme.fududu"
+      }
+    ]
+  ]
+}

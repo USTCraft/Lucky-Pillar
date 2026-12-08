@@ -1,0 +1,154 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        1,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        1,
+        "modifier"
+      ],
+      [
+        {
+          "add": false,
+          "damage": {
+            "type": "minecraft:uniform",
+            "max": 0.9,
+            "min": 0.0
+          },
+          "type": "minecraft:set_damage"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        4,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        4,
+        "modifier"
+      ],
+      [
+        {
+          "id": "minecraft:water",
+          "type": "minecraft:set_potion"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        6,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        6,
+        "modifier"
+      ],
+      [
+        {
+          "add": false,
+          "damage": {
+            "type": "minecraft:uniform",
+            "max": 0.9,
+            "min": 0.0
+          },
+          "type": "minecraft:set_damage"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        9,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        9,
+        "modifier"
+      ],
+      [
+        {
+          "add": false,
+          "count": 10.0,
+          "type": "minecraft:set_count"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        12,
+        "conditions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        12,
+        "condition"
+      ],
+      {
+        "type": "all_of",
+        "terms": [
+          {
+            "predicate": {
+              "biomes": [
+                "minecraft:jungle",
+                "minecraft:sparse_jungle",
+                "minecraft:bamboo_jungle"
+              ]
+            },
+            "type": "minecraft:location_check"
+          }
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,30 @@
+[
+ [
+  0,
+  786
+ ],
+ "function yw-pillar:game/event/select\r\nfunction yw-pillar:game/rule/modify_event\r\nexecute if score #Game EventID matches",
+ [
+  843,
+  845
+ ],
+ [
+  934,
+  3676
+ ],
+ " run function yw-pillar:game/event/32_friends_wine\nexecute if score #Game EventID matches 33",
+ [
+  3676,
+  3926
+ ],
+ "33",
+ [
+  3928,
+  4169
+ ],
+ "33",
+ [
+  4171,
+  4233
+ ]
+]

@@ -1,0 +1,28 @@
+# 幸运之柱 · USTCraft 26.4 维护版
+
+适用于 **Minecraft Java 版 26.4 正式版**。地图原作是一条鱼丸_（鱼丸 Team）的《幸运之柱》0.2.0。USTCraft 的维护内容包括版本适配、事件开关、对局修复、新道具和说明文档。[作者项目](https://github.com/YuWan886/Lucky-Pillar) · [许可证与后续维护讨论](https://github.com/YuWan886/Lucky-Pillar/issues/2)
+
+## 开服
+
+1. 从 [Release](https://github.com/USTCraft/Lucky-Pillar/releases/tag/mc-26.4-1) 下载并解压 `Lucky-Pillar-26.4-installer.zip`。准备 Python 3.8 或以上版本和 64 位 Java 25。
+2. 在安装器目录运行 `python install.py`（Linux 可使用 `python3`）。安装器从作者的 Modrinth 下载 0.2.0，校验 SHA-256 后生成地图、数据包和客户端资源包。默认输出为当前目录下的 `Lucky-Pillar-26.4/`。已有目录会被保留，可用 `--output 新目录` 另选位置。[上游整合包](https://modrinth.com/modpack/lucky-pillar/version/reFTSncs)
+3. 阅读 [Minecraft EULA](https://aka.ms/MinecraftEULA)。同意后，在生成的 `server/eula.txt` 中填入 `eula=true`。进入生成的 `server` 目录运行 `python start.py`。启动器首次会从 Mojang 下载并校验 26.4 服务端。看到 `Done` 即可连接，控制台输入 `stop` 保存并关服。
+4. 将生成的 `Lucky-Pillar-resources-26.4.zip` 发给玩家，放入客户端实例的 `resourcepacks` 目录并在游戏内启用。默认端口 TCP 25565，开启正版验证，困难难度，资源包由玩家手动加载。两位玩家在大厅准备后即可开局。
+
+已下载上游文件时，可执行 `python install.py --upstream "Lucky-Pillar-0.2.0.mrpack"`。安装器支持 Windows、Linux 和 macOS 的 Python 标准库。运行服务端需要 Java 25。[官方版本信息](https://piston-meta.mojang.com/v1/packages/f28593f100192e4ff35c66734d29aad86fc7afd8/26.4.json)
+
+## 玩法与素材
+
+普通定时物品池有 1,571 个原版物品 ID，涵盖从 26.3 到 26.4 新增的全部 28 个 ID。加上药水、附魔书和特殊道具分支，合计可直接抽到 1,574 个基础 ID。完整注册表有 1,686 个 ID，含空气和管理用物品。此处按最终发到玩家手上的基础物品计数，自定义名称或附魔不会重复计数。
+
+四份手册记录本地完整版的玩法。在公开安装版中，新增的影视和音乐采样使用原版声音代替，黄牛和玩偶图使用文字代替。「牛来」通过聊天中的「回应牛来」按钮领奖；「邦友の酒」仍然按拍改变体型。上游原有音乐来自玩家自行下载的作者发布包。
+
+[游玩手册](docs/游玩手册.html) · [物品图鉴](docs/物品图鉴.html) · [事件说明](docs/事件说明.html) · [作者彩蛋与世界交互](docs/作者彩蛋与世界交互.html)
+
+## 接手开发
+
+运行 `python install.py --editable --output work`。在 `work/packs/data` 编辑玩法，`work/packs/animations` 编辑 Animated Java 数据包，`work/packs/resources` 编辑客户端资源。停服后运行 `python work/build.py`，重新启动并将 `work/server/world/resources.zip` 发给测试玩家。
+
+仓库的 `overlay/` 保存新增文件，`patches/` 保存对固定上游版本的逐文件修改，`manifest.json` 指明上游压缩包和修改的成员。新增文件按相同相对路径加入 `overlay/<包名>/`。修改上游已有文件后，使用 `python update_patch.py work data 相对路径 --upstream 上游.mrpack` 保存差异。包名可选 `data`、`animations` 或 `resources`。在另一个空目录重新安装以验证提交。
+
+原始世界和资源以作者发布渠道为准。仓库与 Release 分发维护差异、手册及安装工具。公开使用素材的授权情况可参见[上游讨论](https://github.com/YuWan886/Lucky-Pillar/issues/2)。

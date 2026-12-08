@@ -1,0 +1,41 @@
+{
+  "type": "sequence",
+  "functions": [
+    {
+      "type": "set_components",
+      "components": {
+        "!minecraft:blocks_attacks": {},
+        "lore": [
+          {
+            "text": "近战击败玩家时，全场响起买瓜音效。",
+            "color": "gray",
+            "italic": false
+          }
+        ],
+        "custom_name": {
+          "text": "",
+          "italic": false,
+          "extra": [
+            {
+              "object": "atlas",
+              "atlas": "minecraft:items",
+              "sprite": "minecraft:item/melon_slice"
+            },
+            {
+              "text": " 西瓜刀",
+              "color": "gold",
+              "bold": true
+            }
+          ]
+        },
+        "item_model": "minecraft:melon_slice"
+      }
+    },
+    {
+      "type": "set_custom_data",
+      "tag": {
+        "melon_rev": 3
+      }
+    }
+  ]
+}

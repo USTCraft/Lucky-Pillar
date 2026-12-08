@@ -1,0 +1,25 @@
+{
+  "edits": [
+    [
+      "set",
+      [
+        "criteria",
+        "fly_mace_use",
+        "conditions",
+        "player"
+      ],
+      {
+        "type": "all_of",
+        "terms": [
+          {
+            "entity": "this",
+            "scores": {
+              "Enchant.wind_brust_plus_cooldown": 0
+            },
+            "type": "entity_scores"
+          }
+        ]
+      }
+    ]
+  ]
+}

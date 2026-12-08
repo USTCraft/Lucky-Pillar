@@ -1,0 +1,50 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "criteria",
+        "enchant",
+        "conditions",
+        "entity",
+        "nbt"
+      ]
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "enchant",
+        "conditions",
+        "entity",
+        "type"
+      ],
+      "entity_properties"
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "enchant",
+        "conditions",
+        "entity",
+        "entity"
+      ],
+      "this"
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "enchant",
+        "conditions",
+        "entity",
+        "predicate"
+      ],
+      {
+        "nbt": "{Tags:[\"ita.enchant\",\"lobby.enchant\"]}",
+        "entity_type": "interaction"
+      }
+    ]
+  ]
+}

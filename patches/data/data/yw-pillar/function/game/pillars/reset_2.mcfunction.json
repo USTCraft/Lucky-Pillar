@@ -1,0 +1,17 @@
+[
+ [
+  0,
+  866
+ ],
+ "execute as @e[type=slime,tag=,x=-26,y=-72,z=-26,dx=52,dy=192,dz=52] run function yw-pillar:game/event/26_greedy_slime/despawn\r\n",
+ [
+  866,
+  887
+ ],
+ "type=!slime,",
+ [
+  888,
+  1129
+ ],
+ "\r\n"
+]

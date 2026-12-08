@@ -1,0 +1,13 @@
+execute if score #letterRoll math matches 1..320 run return run function yw-pillar:utils/game/item/envelope/ordinary {"name": "纸", "item": "paper", "color": "gray"}
+execute if score #letterRoll math matches 321..490 run return run function yw-pillar:utils/game/item/envelope/ordinary {"name": "碗", "item": "bowl", "color": "gray"}
+execute if score #letterRoll math matches 491..660 run return run function yw-pillar:utils/game/item/envelope/ordinary {"name": "腐肉", "item": "rotten_flesh", "color": "gray"}
+execute if score #letterRoll math matches 661..830 run return run function yw-pillar:utils/game/item/envelope/ordinary {"name": "胡萝卜", "item": "carrot", "color": "gray"}
+execute if score #letterRoll math matches 831..1000 run return run function yw-pillar:utils/game/item/envelope/ordinary {"name": "毒马铃薯", "item": "poisonous_potato", "color": "gray"}
+execute if score #letterRoll math matches 1001..1125 run return run function yw-pillar:utils/game/item/envelope/special {"name": "击退棒", "item": "knockback_stick", "color": "gold"}
+execute if score #letterRoll math matches 1126..1250 run return run function yw-pillar:utils/game/item/envelope/special {"name": "喵人斧", "item": "meow_axe", "color": "gold"}
+execute if score #letterRoll math matches 1251..1375 run return run function yw-pillar:utils/game/item/envelope/special {"name": "皮鞋", "item": "pixie", "color": "gold"}
+execute if score #letterRoll math matches 1376..1500 run return run function yw-pillar:utils/game/item/envelope/special {"name": "中国人能飞", "item": "fly_mace", "color": "gold"}
+execute if score #letterRoll math matches 1501..1625 run return run function yw-pillar:utils/game/item/envelope/special {"name": "隐身围巾", "item": "invisible_scarf", "color": "gold"}
+execute if score #letterRoll math matches 1626..1750 run return run function yw-pillar:utils/game/item/envelope/special {"name": "我滴神镐", "item": "godly_pickaxe", "color": "gold"}
+execute if score #letterRoll math matches 1751..1875 run return run function yw-pillar:utils/game/item/envelope/special {"name": "手", "item": "long_hand", "color": "gold"}
+execute if score #letterRoll math matches 1876..2000 run return run function yw-pillar:utils/game/item/envelope/ordinary {"name": "下界之星", "item": "nether_star", "color": "gold"}

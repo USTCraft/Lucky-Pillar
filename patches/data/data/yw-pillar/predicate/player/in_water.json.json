@@ -1,0 +1,17 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "condition"
+      ]
+    ],
+    [
+      "set",
+      [
+        "type"
+      ],
+      "entity_properties"
+    ]
+  ]
+}

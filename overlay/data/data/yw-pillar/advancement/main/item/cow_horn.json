@@ -1,0 +1,33 @@
+{
+  "parent": "yw-pillar:main/item/root",
+  "criteria": {
+    "horn": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:goat_horn",
+            "predicates": {
+              "minecraft:custom_data": {
+                "item": "cow_horn"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:goat_horn"
+    },
+    "title": {
+      "text": "牛来",
+      "color": "gold",
+      "italic": false
+    },
+    "description": {
+      "text": "吹一声，等一声牛来。"
+    }
+  }
+}

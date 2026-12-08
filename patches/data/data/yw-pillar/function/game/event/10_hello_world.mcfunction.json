@@ -1,0 +1,26 @@
+[
+ [
+  0,
+  635
+ ],
+ [
+  636,
+  646
+ ],
+ "at @s ",
+ [
+  646,
+  650
+ ],
+ "function yw-pillar:utils/player/cleanse\r\n",
+ [
+  650,
+  663
+ ],
+ "a[tag=ingame,tag=!out]",
+ [
+  664,
+  683
+ ],
+ "\r\neffect give @a[tag=ingame,tag=!out] saturation 1 19\r\n"
+]

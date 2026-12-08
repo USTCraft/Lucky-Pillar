@@ -1,0 +1,38 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "pack",
+        "pack_format"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pack",
+        "min_format",
+        0
+      ],
+      129
+    ],
+    [
+      "set",
+      [
+        "pack",
+        "min_format",
+        1
+      ],
+      0
+    ],
+    [
+      "set",
+      [
+        "pack",
+        "max_format",
+        0
+      ],
+      129
+    ]
+  ]
+}

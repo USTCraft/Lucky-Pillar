@@ -1,0 +1,62 @@
+[
+ "# A grounded sneak cancels voluntary movement",
+ [
+  73,
+  74
+ ],
+ " Never pin the player's position",
+ [
+  74,
+  75
+ ],
+ "\nexecute if predicate yw-pillar:player/key/sneak if entity",
+ [
+  313,
+  317
+ ],
+ "nbt={OnGround:1b}] run return run function yw-pillar:game/event/31_key_inversion/brake\nexecute if ",
+ [
+  317,
+  326
+ ],
+ " ",
+ [
+  327,
+  348
+ ],
+ "sneak run return run function yw-pillar:game/event/31_key_inversion/release\nscoreboard players set #invForward math 0\nscoreboard players set #invRight math 0\nexecute if predicate yw-pillar:player/key/",
+ [
+  348,
+  349
+ ],
+ " run scoreboard players remove #invForward math 1\nexecute if predicate yw-pillar:player/key/",
+ [
+  359,
+  361
+ ],
+ "run scoreboard players add #invForward math 1\nexecute if ",
+ [
+  386,
+  395
+ ],
+ " ",
+ [
+  396,
+  418
+ ],
+ " run scoreboard players add #invRight math 1\nexecute if ",
+ [
+  455,
+  464
+ ],
+ " ",
+ [
+  465,
+  486
+ ],
+ [
+  554,
+  555
+ ],
+ " run scoreboard players remove #invRight math 1\nexecute if score #invForward math matches 0 if score #invRight math matches 0 run return run function yw-pillar:game/event/31_key_inversion/release\nexecute if score #invForward math matches 1 if score #invRight math matches 0 rotated ~0 0 run return run function yw-pillar:game/event/31_key_inversion/move\nexecute if score #invForward math matches 1 if score #invRight math matches 1 rotated ~45 0 run return run function yw-pillar:game/event/31_key_inversion/move\nexecute if score #invForward math matches 0 if score #invRight math matches 1 rotated ~90 0 run return run function yw-pillar:game/event/31_key_inversion/move\nexecute if score #invForward math matches -1 if score #invRight math matches 1 rotated ~135 0 run return run function yw-pillar:game/event/31_key_inversion/move\nexecute if score #invForward math matches -1 if score #invRight math matches 0 rotated ~180 0 run return run function yw-pillar:game/event/31_key_inversion/move\nexecute if score #invForward math matches -1 if score #invRight math matches -1 rotated ~-135 0 run return run function yw-pillar:game/event/31_key_inversion/move\nexecute if score #invForward math matches 0 if score #invRight math matches -1 rotated ~-90 0 run return run function yw-pillar:game/event/31_key_inversion/move\nexecute if score #invForward math matches 1 if score #invRight math matches -1 rotated ~-45 0 run return run function yw-pillar:game/event/31_key_inversion/move\n"
+]

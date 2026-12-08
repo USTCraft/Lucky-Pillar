@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "drink": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:potion",
+          "predicates": {
+            "minecraft:custom_data": {
+              "item": "friends_wine"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "yw-pillar:utils/game/item/friends_wine/drink"
+  }
+}

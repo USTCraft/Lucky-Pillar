@@ -1,0 +1,67 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "iron_sword",
+          "modifier": [
+            {
+              "components": {
+                "custom_name": {
+                  "text": "",
+                  "italic": false,
+                  "extra": [
+                    {
+                      "object": "atlas",
+                      "atlas": "minecraft:items",
+                      "sprite": "minecraft:item/melon_slice"
+                    },
+                    {
+                      "text": " 西瓜刀",
+                      "color": "gold",
+                      "bold": true
+                    }
+                  ]
+                },
+                "lore": [
+                  {
+                    "text": "近战击败玩家时，全场响起买瓜音效。",
+                    "color": "gray",
+                    "italic": false
+                  }
+                ],
+                "item_model": "minecraft:melon_slice",
+                "attribute_modifiers": [
+                  {
+                    "id": "yw-pillar:melon_attack_damage",
+                    "type": "attack_damage",
+                    "amount": 4,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "id": "yw-pillar:melon_attack_speed",
+                    "type": "attack_speed",
+                    "amount": 0,
+                    "operation": "add_value",
+                    "slot": "mainhand",
+                    "display": {
+                      "type": "hidden"
+                    }
+                  }
+                ],
+                "custom_data": {
+                  "item": "huaqiang_melon",
+                  "melon_rev": 3
+                }
+              },
+              "type": "set_components"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

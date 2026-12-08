@@ -1,0 +1,2254 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        0,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        0,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.2",
+                "fallback": "你好:)"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.4",
+                  "fallback": "fishing886_"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "fishing886_"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        1,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        1,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.2",
+                "fallback": "你好:)"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.9",
+                  "fallback": "YuWan_SAMA"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "YuWan_SAMA"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        2,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        2,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.2",
+                "fallback": "你好:)"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.11",
+                  "fallback": "home1247"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "home1247"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        3,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        3,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.4",
+                "fallback": "这里已经满员了"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.12",
+                  "fallback": "XuetiaoG"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "XuetiaoG"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        4,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        4,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.2",
+                "fallback": "你好:)"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.13",
+                  "fallback": "TheXiaoYu0v0_"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "TheXiaoYu0v0_"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        5,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        5,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.2",
+                "fallback": "你好:)"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.14",
+                  "fallback": "pingsanyi"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "pingsanyi"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        6,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        6,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.2",
+                "fallback": "你好:)"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.15",
+                  "fallback": "Rachel521"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "Rachel521"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        7,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        7,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.2",
+                "fallback": "你好:)"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.16",
+                  "fallback": "BingHuoX"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "BingHuoX"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        8,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        8,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.2",
+                "fallback": "你好:)"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.17",
+                  "fallback": "mc_mdba"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "mc_mdba"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        9,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        9,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.2",
+                "fallback": "你好:)"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.18",
+                  "fallback": "bulu__boom"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "bulu__boom"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        10,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        10,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.2",
+                "fallback": "你好:)"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.19",
+                  "fallback": "TheTaiZiY"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "TheTaiZiY"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        11,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        11,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.5",
+                "fallback": "祝君好运:）"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.20",
+                  "fallback": "CraftSuperkulou"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "CraftSuperkulou"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        12,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        12,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.6",
+                "fallback": "土豆地雷"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.21",
+                  "fallback": "HashBrown0v0"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "HashBrown0v0"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        13,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        13,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.2",
+                "fallback": "你好:)"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.22",
+                  "fallback": "baokaixin"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "baokaixin"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        14,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        14,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.2",
+                "fallback": "你好:)"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.23",
+                  "fallback": "si_feng"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "si_feng"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        15,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        15,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.7",
+                "fallback": "你好可爱，摸摸❤️"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.24",
+                  "fallback": "angeng233"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "angeng233"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        16,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        16,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.2",
+                "fallback": "你好:)"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.25",
+                  "fallback": "iamakiller1654"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "iamakiller1654"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        17,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        17,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.2",
+                "fallback": "你好:)"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.26",
+                  "fallback": "Mayro_Neko"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "Mayro_Neko"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        18,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        18,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.2",
+                "fallback": "你好:)"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.27",
+                  "fallback": "Hart_GS"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "Hart_GS"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        19,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        19,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.2",
+                "fallback": "你好:)"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.28",
+                  "fallback": "Offline_Anytime"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "Offline_Anytime"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        20,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        20,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.2",
+                "fallback": "你好:)"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.29",
+                  "fallback": "Tianxiao123"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "Tianxiao123"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        21,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        21,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.2",
+                "fallback": "你好:)"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.30",
+                  "fallback": "Carefree_lonely"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "Carefree_lonely"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        22,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        22,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.2",
+                "fallback": "你好:)"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.31",
+                  "fallback": "Fthr_LinnCdr"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "Fthr_LinnCdr"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        23,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        23,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.2",
+                "fallback": "你好:)"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.32",
+                  "fallback": "M14_MOD3"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "M14_MOD3"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        24,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        24,
+        "modifier"
+      ],
+      [
+        {
+          "components": {
+            "custom_name": {
+              "color": "gold",
+              "bold": true,
+              "italic": false,
+              "translate": "json.yw-pillar.loot_table.doll.1",
+              "fallback": "幸运玩偶"
+            },
+            "lore": [
+              {
+                "color": "green",
+                "translate": "json.yw-pillar.loot_table.doll.8",
+                "fallback": "我喜欢你们也来玩玩MW看看吧兑，，，（）"
+              },
+              [
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.loot_table.doll.3",
+                  "fallback": "玩家ID："
+                },
+                {
+                  "color": "aqua",
+                  "translate": "json.yw-pillar.dialog.testplayer.015.33",
+                  "fallback": "efsdw"
+                }
+              ]
+            ],
+            "item_model": "yw-pillar:doll",
+            "custom_model_data": {
+              "strings": [
+                "efsdw"
+              ]
+            },
+            "death_protection": {
+              "death_effects": [
+                {
+                  "type": "clear_all_effects"
+                },
+                {
+                  "type": "apply_effects",
+                  "effects": [
+                    {
+                      "id": "regeneration",
+                      "amplifier": 2,
+                      "duration": 1200
+                    },
+                    {
+                      "id": "fire_resistance",
+                      "duration": 1600
+                    },
+                    {
+                      "id": "resistance",
+                      "amplifier": 1,
+                      "duration": 600
+                    },
+                    {
+                      "id": "absorption",
+                      "amplifier": 2,
+                      "duration": 200
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "type": "set_components"
+        }
+      ]
+    ]
+  ]
+}

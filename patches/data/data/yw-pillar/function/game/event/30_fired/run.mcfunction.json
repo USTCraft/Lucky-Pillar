@@ -1,0 +1,36 @@
+[
+ [
+  2,
+  3
+ ],
+ " Ignite via the vanilla enchantment effect on the next entity tick.\r\nexecute unless items entity @s armor.body * run return run item replace entity @s armor.body with paper[equippable={slot:\"body\"},custom_data={yw_sunlight:1b},enchantments={\"",
+ [
+  5,
+  15
+ ],
+ "sunlight\":1}]\r\nexecute unless items entity @s saddle * run return run item replace entity @s saddle with paper",
+ [
+  60,
+  61
+ ],
+ "equippable={slot:\"saddle\"},custom_data={yw_sunlight:1b},enchantments={\"",
+ [
+  79,
+  89
+ ],
+ "sunlight\":1}",
+ [
+  105,
+  106
+ ],
+ [
+  130,
+  133
+ ],
+ " Preserve both slots if another pack already uses them.\r\ndamage @s 1 minecraft:on_fire\r\nparticle minecraft:flame ~ ~1 ~ 0.18 0.35 0.18 0",
+ [
+  357,
+  361
+ ],
+ "8\r\n"
+]

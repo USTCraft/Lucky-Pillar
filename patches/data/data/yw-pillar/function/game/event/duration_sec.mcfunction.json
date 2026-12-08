@@ -1,0 +1,11 @@
+[
+ [
+  0,
+  258
+ ],
+ [
+  491,
+  593
+ ],
+ "\r\n\r\n\r\nexecute if score #Game EventID matches 30 as @a[tag=ingame,tag=!out] at @s if predicate yw-pillar:player/under_sun unless predicate yw-pillar:player/in_water run function yw-pillar:game/event/30_fired/run\r\n"
+]

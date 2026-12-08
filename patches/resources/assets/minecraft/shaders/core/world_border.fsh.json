@@ -1,0 +1,96 @@
+[
+  [
+    0,
+    14
+  ],
+  "#extension GL_ARB_separate_shader_objects : require\r\n",
+  [
+    14,
+    17
+  ],
+  [
+    21,
+    22
+  ],
+  "nclude",
+  [
+    27,
+    56
+  ],
+  ".glsl>\r\n#include <minecraft:oit",
+  [
+    56,
+    97
+  ],
+  "layout(location = 0) ",
+  [
+    97,
+    119
+  ],
+  "#ifndef OIT_ALPHA_ONLY\r\nlayout(location = 0) ",
+  [
+    119,
+    138
+  ],
+  "\r\n#endif\r\n\r\nvec4 calculateFinalColor(vec4 color) {\r\n    color *= ColorModulator;\r\n    #ifdef OIT_ACCUMULATE\r\n    color = sampleColorForAccumulation(color);\r\n    #endif\r\n    return color;\r\n}",
+  [
+    138,
+    209
+  ],
+  "color.a *= 0.2;\r\n    ",
+  [
+    209,
+    257
+  ],
+  [
+    261,
+    267
+  ],
+  "#ifdef",
+  [
+    269,
+    270
+  ],
+  "OIT_ALPHA_ONLY\r\n    executeAlphaOnlyPhase(gl_FragCoord.z, color.a);\r\n    #else",
+  [
+    297,
+    315
+  ],
+  "calculat",
+  [
+    316,
+    317
+  ],
+  "FinalColor",
+  [
+    319,
+    325
+  ],
+  ");\r\n",
+  [
+    330,
+    331
+  ],
+  [
+    338,
+    339
+  ],
+  [
+    340,
+    341
+  ],
+  [
+    345,
+    346
+  ],
+  "#en",
+  [
+    355,
+    356
+  ],
+  "if",
+  [
+    363,
+    368
+  ]
+]

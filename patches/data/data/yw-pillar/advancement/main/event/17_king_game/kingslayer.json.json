@@ -1,0 +1,57 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "criteria",
+        "kill_king",
+        "conditions",
+        "entity",
+        "equipment"
+      ]
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "kill_king",
+        "conditions",
+        "entity",
+        "type"
+      ],
+      "entity_properties"
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "kill_king",
+        "conditions",
+        "entity",
+        "entity"
+      ],
+      "this"
+    ],
+    [
+      "set",
+      [
+        "criteria",
+        "kill_king",
+        "conditions",
+        "entity",
+        "predicate"
+      ],
+      {
+        "equipment": {
+          "head": {
+            "items": "diamond_helmet",
+            "components": {
+              "item_model": "yw-pillar:event/crown"
+            }
+          }
+        },
+        "entity_type": "player"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "pools",
+        1,
+        "entries",
+        0,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        1,
+        "entries",
+        0,
+        "modifier"
+      ],
+      [
+        {
+          "count": {
+            "min": 4,
+            "max": 10,
+            "type": "uniform"
+          },
+          "type": "set_count"
+        }
+      ]
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        2,
+        "entries",
+        1,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        2,
+        "entries",
+        1,
+        "modifier"
+      ],
+      [
+        {
+          "count": {
+            "min": 1,
+            "max": 5,
+            "type": "uniform"
+          },
+          "type": "set_count"
+        }
+      ]
+    ]
+  ]
+}

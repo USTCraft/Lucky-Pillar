@@ -1,0 +1,7 @@
+[
+ [
+  0,
+  834
+ ],
+ "\r\nscoreboard players reset @a[scores={TimeLoot=-2147483648..}] TimeLoot\r\nscoreboard players reset @a[scores={TimeEvent=-2147483648..}] TimeEvent\r\nscoreboard players reset @a[scores={TimeBorder=-2147483648..}] TimeBorder\r\nscoreboard players reset @a[scores={TimeBegin=-2147483648..}] TimeBegin\r\n"
+]

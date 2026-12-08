@@ -1,0 +1,41 @@
+{
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:player"
+          }
+        },
+        "killing_blow": {
+          "is_direct": true,
+          "tags": [
+            {
+              "id": "#minecraft:is_player_attack",
+              "expected": true
+            }
+          ],
+          "direct_entity": {
+            "entity_type": "minecraft:player",
+            "equipment": {
+              "mainhand": {
+                "items": "minecraft:iron_sword",
+                "predicates": {
+                  "minecraft:custom_data": {
+                    "item": "huaqiang_melon"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "yw-pillar:utils/game/item/huaqiang_melon"
+  }
+}

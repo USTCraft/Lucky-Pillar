@@ -1,0 +1,12 @@
+[
+ [
+  0,
+  548
+ ],
+ "execute unless data entity",
+ [
+  550,
+  552
+ ],
+ "s data.owner run return run function animated_java:item_hypnosis_app/remove/this\nfunction yw-pillar:utils/game/item/hypnosis_app/follow with entity @s data"
+]

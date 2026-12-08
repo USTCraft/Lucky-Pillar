@@ -1,0 +1,58 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:goat_horn",
+          "modifier": [
+            {
+              "type": "set_components",
+              "components": {
+                "instrument": {
+                  "sound_event": {
+                    "sound_id": "minecraft:intentionally_empty"
+                  },
+                  "description": {
+                    "text": "牛来"
+                  },
+                  "range": 1,
+                  "use_duration": 0.15
+                },
+                "custom_name": {
+                  "text": "牛来",
+                  "color": "gold",
+                  "italic": false
+                },
+                "custom_data": {
+                  "item": "cow_horn"
+                },
+                "consumable": {
+                  "consume_seconds": 0.15,
+                  "animation": "toot_horn",
+                  "sound": {
+                    "sound_id": "minecraft:intentionally_empty"
+                  },
+                  "has_consume_particles": false
+                },
+                "lore": [
+                  {
+                    "text": "吹响后消耗。其他选手有 5 秒回应。",
+                    "color": "yellow",
+                    "italic": false
+                  },
+                  {
+                    "text": "点黄牛或「回应牛来」领牛刷怪蛋，超时受 4 点伤害。",
+                    "color": "yellow",
+                    "italic": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

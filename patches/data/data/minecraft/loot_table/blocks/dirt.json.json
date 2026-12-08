@@ -1,0 +1,56 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "conditions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "condition"
+      ],
+      {
+        "type": "all_of",
+        "terms": [
+          {
+            "type": "minecraft:survives_explosion"
+          }
+        ]
+      }
+    ],
+    [
+      "remove",
+      [
+        "pools",
+        1,
+        "conditions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        1,
+        "condition"
+      ],
+      {
+        "type": "all_of",
+        "terms": [
+          {
+            "entity": "this",
+            "scores": {
+              "LuckyBlock": 1
+            },
+            "type": "entity_scores"
+          }
+        ]
+      }
+    ]
+  ]
+}

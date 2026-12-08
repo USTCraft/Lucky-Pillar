@@ -1,0 +1,34 @@
+{
+  "edits": [
+    [
+      "set",
+      [],
+      {
+        "type": "all_of",
+        "terms": [
+          {
+            "predicate": {
+              "can_see_sky": true,
+              "dimension": "minecraft:overworld"
+            },
+            "type": "location_check"
+          },
+          {
+            "period": 24000,
+            "value": {
+              "min": 0,
+              "max": 12000
+            },
+            "type": "time_check",
+            "clock": "minecraft:overworld"
+          },
+          {
+            "raining": false,
+            "thundering": false,
+            "type": "weather_check"
+          }
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        0,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        0,
+        "modifier"
+      ],
+      [
+        {
+          "entity": "this",
+          "lore": [
+            {
+              "color": "aqua",
+              "extra": [
+                {
+                  "selector": "@s",
+                  "color": "yellow",
+                  "bold": true
+                }
+              ],
+              "translate": "json.yw-pillar.loot_table.log.death.killedby.1",
+              "fallback": "因为"
+            }
+          ],
+          "mode": "append",
+          "type": "set_lore"
+        }
+      ]
+    ]
+  ]
+}

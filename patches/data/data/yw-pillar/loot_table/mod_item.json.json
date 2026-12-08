@@ -1,0 +1,25 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        0,
+        "name"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        0,
+        "items"
+      ],
+      "#yw-pillar:mod_item"
+    ]
+  ]
+}

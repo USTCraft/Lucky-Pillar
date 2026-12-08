@@ -1,0 +1,11 @@
+[
+ [
+  0,
+  283
+ ],
+ "unless score #event16 DisabledEvent matches 1 ",
+ [
+  283,
+  422
+ ]
+]

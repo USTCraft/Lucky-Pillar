@@ -1,0 +1,41 @@
+{
+  "description": {
+    "text": "日晒"
+  },
+  "supported_items": "minecraft:paper",
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots": [
+    "body",
+    "saddle"
+  ],
+  "effects": {
+    "minecraft:prevent_equipment_drop": {},
+    "minecraft:tick": [
+      {
+        "effect": {
+          "type": "all_of",
+          "effects": [
+            {
+              "type": "ignite",
+              "duration": 2
+            },
+            {
+              "type": "run_function",
+              "function": "yw-pillar:game/event/30_fired/remove"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

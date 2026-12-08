@@ -1,0 +1,94 @@
+{
+  "edits": [
+    [
+      "splice",
+      [
+        "body"
+      ],
+      0,
+      0,
+      [
+        {
+          "type": "plain_message",
+          "contents": "调整滑块后，点击对应的“应用”按钮。可连续修改多项。"
+        }
+      ]
+    ],
+    [
+      "splice",
+      [
+        "actions"
+      ],
+      0,
+      1,
+      [
+        {
+          "label": [
+            "应用 · ",
+            {
+              "translate": "json.yw-pillar.dialog.settings.time.2",
+              "fallback": "物品间隔时间"
+            }
+          ],
+          "action": {
+            "type": "dynamic/run_command",
+            "template": "trigger TimeLoot set $(loot_time)"
+          }
+        },
+        {
+          "label": [
+            "应用 · ",
+            {
+              "translate": "json.yw-pillar.dialog.settings.time.3",
+              "fallback": "事件间隔时间"
+            }
+          ],
+          "action": {
+            "type": "dynamic/run_command",
+            "template": "trigger TimeEvent set $(event_time)"
+          }
+        },
+        {
+          "label": [
+            "应用 · ",
+            {
+              "translate": "json.yw-pillar.dialog.settings.time.4",
+              "fallback": "边界收缩时间"
+            }
+          ],
+          "action": {
+            "type": "dynamic/run_command",
+            "template": "trigger TimeBorder set $(border_time)"
+          }
+        },
+        {
+          "label": [
+            "应用 · ",
+            {
+              "translate": "json.yw-pillar.dialog.settings.time.5",
+              "fallback": "准备时间"
+            }
+          ],
+          "action": {
+            "type": "dynamic/run_command",
+            "template": "trigger TimeBegin set $(begin_time)"
+          }
+        }
+      ]
+    ],
+    [
+      "set",
+      [
+        "pause"
+      ],
+      false
+    ],
+    [
+      "set",
+      [
+        "after_action"
+      ],
+      "none"
+    ]
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "pools",
+        0,
+        "entries",
+        1,
+        "functions"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        1,
+        "modifier"
+      ],
+      [
+        {
+          "tag": {
+            "item": "loot_chest"
+          },
+          "type": "set_custom_data"
+        }
+      ]
+    ]
+  ]
+}

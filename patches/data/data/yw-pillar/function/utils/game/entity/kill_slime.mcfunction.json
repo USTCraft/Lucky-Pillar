@@ -1,0 +1,31 @@
+[
+ [
+  297,
+  305
+ ],
+ "as",
+ [
+  314,
+  328
+ ],
+ ",tag",
+ [
+  346,
+  347
+ ],
+ "event.26_greedy_slime",
+ [
+  386,
+  411
+ ],
+ [
+  417,
+  422
+ ],
+ "event",
+ [
+  428,
+  429
+ ],
+ "26_greedy_slime/despawn\r\nscoreboard players reset * SlimeParent\r\n"
+]

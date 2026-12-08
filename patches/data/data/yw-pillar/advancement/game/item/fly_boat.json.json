@@ -1,0 +1,29 @@
+{
+  "edits": [
+    [
+      "set",
+      [
+        "criteria",
+        "fly_boat_use",
+        "conditions",
+        "location"
+      ],
+      {
+        "type": "all_of",
+        "terms": [
+          {
+            "predicate": {
+              "items": "pig_spawn_egg",
+              "predicates": {
+                "custom_data": {
+                  "item": "fly_boat"
+                }
+              }
+            },
+            "type": "match_tool"
+          }
+        ]
+      }
+    ]
+  ]
+}

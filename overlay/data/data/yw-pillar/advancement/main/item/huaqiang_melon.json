@@ -1,0 +1,37 @@
+{
+  "parent": "yw-pillar:main/item/root",
+  "criteria": {
+    "find": {
+      "trigger": "inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:iron_sword",
+            "predicates": {
+              "minecraft:custom_data": {
+                "item": "huaqiang_melon"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_sword",
+      "components": {
+        "minecraft:item_model": "minecraft:melon_slice"
+      }
+    },
+    "title": {
+      "text": "西瓜刀",
+      "color": "gold",
+      "bold": true,
+      "italic": false
+    },
+    "description": {
+      "text": "这瓜保熟吗？"
+    }
+  }
+}

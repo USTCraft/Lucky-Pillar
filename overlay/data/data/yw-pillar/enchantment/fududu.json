@@ -1,0 +1,130 @@
+{
+  "description": {
+    "text": "胆子肥嘟嘟"
+  },
+  "supported_items": "#minecraft:enchantable/head_armor",
+  "slots": [
+    "head"
+  ],
+  "weight": 2,
+  "max_level": 1,
+  "anvil_cost": 4,
+  "min_cost": {
+    "base": 20,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 50,
+    "per_level_above_first": 0
+  },
+  "exclusive_set": "minecraft:thorns",
+  "effects": {
+    "post_attack": [
+      {
+        "enchanted": "victim",
+        "affected": "victim",
+        "effect": {
+          "type": "run_function",
+          "function": "yw-pillar:utils/game/item/fududu/mark"
+        },
+        "requirements": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "player"
+          }
+        }
+      },
+      {
+        "enchanted": "victim",
+        "affected": "attacker",
+        "effect": {
+          "type": "all_of",
+          "effects": [
+            {
+              "type": "run_function",
+              "function": "yw-pillar:utils/game/item/fududu/feedback"
+            },
+            {
+              "type": "damage_entity",
+              "damage_type": "minecraft:thorns",
+              "min_damage": 1,
+              "max_damage": 4
+            }
+          ]
+        },
+        "requirements": {
+          "type": "all_of",
+          "terms": [
+            {
+              "type": "entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "player"
+              }
+            },
+            {
+              "type": "entity_properties",
+              "entity": "attacker",
+              "predicate": {
+                "entity_type": "player"
+              }
+            },
+            {
+              "type": "any_of",
+              "terms": [
+                {
+                  "type": "damage_source_properties",
+                  "predicate": {
+                    "tags": [
+                      {
+                        "id": "#minecraft:is_player_attack",
+                        "expected": true
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "entity_properties",
+                  "entity": "direct_attacker",
+                  "predicate": {
+                    "entity_type": "#minecraft:arrows"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "inverted",
+              "term": {
+                "type": "entity_properties",
+                "entity": "attacker",
+                "predicate": {
+                  "nbt": "{Tags:[\"fududu.wearer\"]}"
+                }
+              }
+            },
+            {
+              "type": "random_chance",
+              "chance": 0.3
+            }
+          ]
+        }
+      },
+      {
+        "enchanted": "victim",
+        "affected": "victim",
+        "effect": {
+          "type": "run_function",
+          "function": "yw-pillar:utils/game/item/fududu/unmark"
+        },
+        "requirements": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "player"
+          }
+        }
+      }
+    ]
+  }
+}

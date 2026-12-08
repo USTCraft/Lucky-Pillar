@@ -1,0 +1,19 @@
+{
+  "edits": [
+    [
+      "set",
+      [
+        "pools",
+        0,
+        "entries",
+        0,
+        "modifier",
+        0,
+        "components",
+        "custom_name",
+        "fallback"
+      ],
+      "中国人能飞"
+    ]
+  ]
+}

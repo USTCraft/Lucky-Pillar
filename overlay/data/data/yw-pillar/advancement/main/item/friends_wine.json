@@ -1,0 +1,38 @@
+{
+  "parent": "yw-pillar:main/item/root",
+  "criteria": {
+    "bottle": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:potion",
+            "predicates": {
+              "minecraft:custom_data": {
+                "item": "friends_wine"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:potion",
+      "components": {
+        "minecraft:potion_contents": {
+          "custom_color": 16262179
+        }
+      }
+    },
+    "title": {
+      "text": "邦友の酒",
+      "color": "gold",
+      "italic": false
+    },
+    "description": {
+      "text": "喝一瓶，跟着节拍摇摆。"
+    }
+  }
+}

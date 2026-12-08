@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "blow": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:paper",
+          "predicates": {
+            "minecraft:custom_data": {
+              "item": "envelope"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "yw-pillar:utils/game/item/envelope/use"
+  }
+}

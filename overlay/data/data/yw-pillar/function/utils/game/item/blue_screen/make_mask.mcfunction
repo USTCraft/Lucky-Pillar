@@ -1,0 +1,1 @@
+$item replace entity @s armor.head with carved_pumpkin[custom_name={translate:"yw-pillar.function.utils.game.item.blue_screen.1",fallback:"你蓝屏了",color:"blue"},equippable={slot:"head",camera_overlay:"yw-pillar:item/special/blue_screen"},enchantments={binding_curse:1},custom_data={yw_blue:{start:$(start)}}]

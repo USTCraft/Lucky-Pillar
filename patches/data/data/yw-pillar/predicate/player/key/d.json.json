@@ -1,0 +1,36 @@
+{
+  "edits": [
+    [
+      "remove",
+      [
+        "condition"
+      ]
+    ],
+    [
+      "remove",
+      [
+        "predicate",
+        "type_specific"
+      ]
+    ],
+    [
+      "set",
+      [
+        "predicate",
+        "type_specific/player"
+      ],
+      {
+        "input": {
+          "right": true
+        }
+      }
+    ],
+    [
+      "set",
+      [
+        "type"
+      ],
+      "entity_properties"
+    ]
+  ]
+}

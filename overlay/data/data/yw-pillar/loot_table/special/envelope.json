@@ -1,0 +1,44 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "paper",
+          "modifier": [
+            {
+              "type": "set_components",
+              "components": {
+                "item_model": "yw-pillar:special/envelope",
+                "custom_name": {
+                  "text": "信封",
+                  "color": "gold",
+                  "italic": false
+                },
+                "custom_data": {
+                  "item": "envelope"
+                },
+                "consumable": {
+                  "consume_seconds": 0.05,
+                  "animation": "none",
+                  "sound": {
+                    "sound_id": "minecraft:intentionally_empty"
+                  },
+                  "has_consume_particles": false
+                },
+                "lore": [
+                  {
+                    "text": "使用后拆信，10 秒后全服揭晓。",
+                    "color": "yellow",
+                    "italic": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

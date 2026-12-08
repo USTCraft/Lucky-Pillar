@@ -1,0 +1,7 @@
+[
+ [
+  0,
+  605
+ ],
+ "\r\n\r\n\ntellraw @a[tag=ingame,tag=!out] {\"text\":\"落地时按住潜行可停止走位，仍会受到击退。\",\"color\":\"gray\"}\n"
+]
