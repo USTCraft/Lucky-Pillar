@@ -155,8 +155,9 @@ def main():
                         shutil.copyfileobj(source, stream)
             for kind, spec in manifest["packs"].items():
                 assemble_pack(base, stage, kind, spec, args.editable)
-        for name in ("server.properties", "start.py"):
+        for name in ("server.properties", "start.py", "start.sh"):
             shutil.copyfile(ROOT / "deploy" / name, stage / "server" / name)
+        (stage / "server/start.sh").chmod(0o755)
         (stage / "server/eula.txt").write_bytes(b"eula=false\n")
         shutil.copyfile(stage / "server/world/resources.zip", stage / "Lucky-Pillar-resources-26.4.1.zip")
         if args.editable:
