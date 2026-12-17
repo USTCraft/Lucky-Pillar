@@ -434,5 +434,5 @@
   4300,
   4519
  ],
- "\n\n\ndata modify storage yw-pillar:settings game.mc_version set value \"26.4\"\n\ndata modify storage yw-pillar:system info.mc_version set value \"26.4\"\nscoreboard objectives add EventSetting trigger\nscoreboard objectives add TimeLoot trigger\nscoreboard objectives add TimeEvent trigger\nscoreboard objectives add TimeBorder trigger\nscoreboard objectives add TimeBegin trigger\nscoreboard objectives add HypnoGuard dummy\nscoreboard objectives add SlimeParent dummy\n\nscoreboard objectives add WineLeft dummy\nscoreboard objectives add WinePhase dummy\nscoreboard objectives add CowReply trigger\n"
+ "\n\n\ndata modify storage yw-pillar:settings game.mc_version set value \"26.4.1\"\n\ndata modify storage yw-pillar:system info.mc_version set value \"26.4.1\"\nscoreboard objectives add EventSetting trigger\nscoreboard objectives add TimeLoot trigger\nscoreboard objectives add TimeEvent trigger\nscoreboard objectives add TimeBorder trigger\nscoreboard objectives add TimeBegin trigger\nscoreboard objectives add HypnoGuard dummy\nscoreboard objectives add SlimeParent dummy\n\nscoreboard objectives add WineLeft dummy\nscoreboard objectives add WinePhase dummy\nscoreboard objectives add CowReply trigger\n"
 ]

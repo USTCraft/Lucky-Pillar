@@ -1,4 +1,4 @@
-"""Package the editable local packs for the 26.4 server."""
+"""Package the editable local packs for the 26.4.1 server."""
 from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
 

@@ -1,4 +1,4 @@
-"""Fetch the official 26.4 dedicated server and start the map."""
+"""Fetch the official 26.4.1 dedicated server and start the map."""
 from hashlib import sha256
 from pathlib import Path
 import os
@@ -9,8 +9,8 @@ import urllib.request
 
 ROOT = Path(__file__).resolve().parent
 SERVER = ROOT / "server.jar"
-URL = "https://piston-data.mojang.com/v1/objects/61082a6d523bb729ae1e775a0c3c74bdee576c27/server.jar"
-SHA256 = "1b7108022d738aa558ae4834cc361f9fc0082f63b9d4962f21b191866e62465d"
+URL = "https://piston-data.mojang.com/v1/objects/20079a472e74225dc17f924ae69eb7710b372f58/server.jar"
+SHA256 = "ca9ff6a1b27e603d4abb3660eb00884019675471f8cfe99a4f4659d2c79ffa96"
 
 def digest(path):
     result = sha256()

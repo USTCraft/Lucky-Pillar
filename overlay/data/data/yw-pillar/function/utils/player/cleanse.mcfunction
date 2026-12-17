@@ -1,4 +1,4 @@
-# Harmful effects in 26.4. Leave beneficial and neutral effects intact.
+# Harmful effects in 26.4.1. Leave beneficial and neutral effects intact.
 effect clear @s slowness
 effect clear @s mining_fatigue
 effect clear @s instant_damage

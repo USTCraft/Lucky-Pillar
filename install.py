@@ -1,4 +1,4 @@
-"""Assemble the 26.4 server from the author's pinned Modrinth download."""
+"""Assemble the 26.4.1 server from the author's pinned Modrinth download."""
 import argparse
 import gzip
 import hashlib
@@ -121,7 +121,7 @@ def assemble_pack(base, stage, kind, spec, editable):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--upstream", type=Path, help="Use a local copy of the original 0.2.0 .mrpack")
-    parser.add_argument("--output", type=Path, default=Path("Lucky-Pillar-26.4"), help="New directory for the assembled server")
+    parser.add_argument("--output", type=Path, default=Path("Lucky-Pillar-26.4.1"), help="New directory for the assembled server")
     parser.add_argument("--editable", action="store_true", help="Also unpack editable sources and the build script")
     args = parser.parse_args()
     dest = args.output.resolve()
@@ -134,7 +134,7 @@ def main():
         original = args.upstream
         if original is None:
             original = Path(temp) / "source.mrpack"
-            req = urllib.request.Request(URL, headers={"User-Agent": "USTCraft-LuckyPillar-26.4-installer/1"})
+            req = urllib.request.Request(URL, headers={"User-Agent": "USTCraft-LuckyPillar-26.4.1-installer/1"})
             with urllib.request.urlopen(req, timeout=120) as response, original.open("wb") as output:
                 shutil.copyfileobj(response, output)
         if hashlib.sha256(original.read_bytes()).hexdigest() != manifest["upstream_sha256"]:
@@ -158,12 +158,12 @@ def main():
         for name in ("server.properties", "start.py"):
             shutil.copyfile(ROOT / "deploy" / name, stage / "server" / name)
         (stage / "server/eula.txt").write_bytes(b"eula=false\n")
-        shutil.copyfile(stage / "server/world/resources.zip", stage / "Lucky-Pillar-resources-26.4.zip")
+        shutil.copyfile(stage / "server/world/resources.zip", stage / "Lucky-Pillar-resources-26.4.1.zip")
         if args.editable:
             shutil.copyfile(ROOT / "build.py", stage / "build.py")
         stage.rename(dest)
     print("Server:", dest / "server")
-    print("Client resource pack:", dest / "Lucky-Pillar-resources-26.4.zip")
+    print("Client resource pack:", dest / "Lucky-Pillar-resources-26.4.1.zip")
 
 
 if __name__ == "__main__":
