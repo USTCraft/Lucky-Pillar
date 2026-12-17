@@ -8,11 +8,13 @@
 - [完整服务端 · 35.3 MiB](https://github.com/USTCraft/Lucky-Pillar/releases/download/v26.4.1/Lucky-Pillar-server-26.4.1.zip)　解压后按《部署说明》启动。服务端内置的 `world/resources.zip` 与玩家资源包一致。
 - [SHA-256 校验文件](https://github.com/USTCraft/Lucky-Pillar/releases/download/v26.4.1/SHA256SUMS.txt) · [发行说明](https://github.com/USTCraft/Lucky-Pillar/releases/tag/v26.4.1)
 
+服务端通过 [gh-proxy.org](https://gh-proxy.org/https://github.com/USTCraft/Lucky-Pillar/releases/download/v26.4.1/Lucky-Pillar-resources-26.4.1.zip) 提供资源包。进服时可选择下载资源包，拒绝后仍可游玩。原版客户端使用 `resource-pack-sha1` 校验下载。`resource-pack-sha256` 是供服主手动核对的附加字段。
+
 完整服务端需要 Java 25 和 Python 3.8 或更高版本。首次启动前阅读并同意 [Minecraft EULA](https://aka.ms/MinecraftEULA)，将 `eula.txt` 改为 `eula=true`，运行 `python start.py`。默认端口 TCP 25554，正版验证和白名单均已开启。请在控制台输入 `whitelist add 玩家名` 添加玩家。
 
 ## 从上游安装
 
-以下安装器使用原版声音和文字替代新增的影音采样和梗图。
+以下旧版安装器生成的资源包使用原版声音和文字替代新增的影音采样和梗图。当前仓库安装器也会在进服时提供上面的完整资源包。
 
 1. 从 [Release](https://github.com/USTCraft/Lucky-Pillar/releases/tag/mc-26.4.1-1) 下载并解压 `Lucky-Pillar-26.4.1-installer.zip`。准备 Python 3.8 或以上版本和 64 位 Java 25。
 2. 在安装器目录运行 `python install.py`（Linux 可使用 `python3`）。安装器从作者的 Modrinth 下载 0.2.0，校验 SHA-256 后生成地图、数据包和客户端资源包。默认输出为当前目录下的 `Lucky-Pillar-26.4.1/`。已有目录会被保留，可用 `--output 新目录` 另选位置。[上游整合包](https://modrinth.com/modpack/lucky-pillar/version/reFTSncs)
